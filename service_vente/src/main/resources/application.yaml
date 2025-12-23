@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: service_vente
+  config:
+    import: optional:configserver:http://localhost:8888
+  thymeleaf:
+    cache: false
+application:
+  config:
+    stock-url: http://localhost:8083/produits
+    commerce-url: http://localhost:8085/commerce
+logging:
+  level:
+    org:
+      springframework:
+        web: DEBUG
+        security: DEBUG
+
+security:
+  jwt:
+    secret-key: YcGdofLl7uN+FBShaJw7PxXoB2gxqSvcPEvd5TYdWaY=
+    expiration-time: 3600000
